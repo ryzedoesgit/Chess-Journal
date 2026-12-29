@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess Journal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="backdrop" aria-hidden="true"></div>
+<div id="frame" aria-hidden="true"></div>
+<header class="top">
+  <div class="brand"><h1><button id="home">Chess Journal</button></h1></div>
+  <div class="mid"><nav aria-label="Main">
+    <span id="marker" class="glider" aria-hidden="true"></span>
+    <button data-view="games">Games</button>
+    <button data-view="analyse">Analyse</button>
+    <button data-view="practice">Practice</button>
+    <button data-view="thoughts">Progress</button>
+  </nav><button id="compile" aria-label="Compile document" title="Compile document"></button></div>
+  <div class="tools">
+    <span id="saved" role="status"></span>
+    <div class="seg modes" role="group" aria-label="Colours"><span id="mode-marker" class="glider" aria-hidden="true"></span><button data-mode-to="light">Light</button><button data-mode-to="dark">Dark</button></div>
+    <button id="help" aria-label="Guide" title="Guide">?</button>
+    <div class="sound"><button id="sound"></button><div class="volume"><div><input id="volume" type="range" min="0" max="100" step="5" aria-label="Volume"></div></div></div>
+    <div class="folder"><button id="folder" aria-label="Your saved documents" title="Your saved documents" aria-expanded="false" aria-controls="folder-panel"></button><section id="folder-panel" class="card fold-panel" hidden></section></div>
+  </div>
+  <button id="backup-alert" hidden></button>
+</header>
+<main id="main"></main>
+<p id="toast" role="status"></p>
+<div id="undo" role="status" hidden></div>
+<p id="synced" role="status"></p>
+<dialog id="lesson" closedby="none"></dialog>
+<dialog id="guide" aria-label="Guide"></dialog>
+<dialog id="reader" aria-label="Saved document"></dialog>
+
+<!-- Order matters: each file uses the ones above it. -->
+<script src="js/chess.js"></script>
+<script src="js/store.js"></script>
+<script src="js/backup.js"></script>
+<script src="js/lichess.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/coach.js"></script>
+<script src="js/threats.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/board.js"></script>
+<script src="js/report.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/lesson.js"></script>
+<script src="js/openings.js"></script>
+<script src="js/review.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/spot.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/peek.js"></script>
+<script src="js/paper.js"></script>
+<script src="js/keep.js"></script>
+<script src="js/home.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/reader.js"></script>
+<script src="js/folder.js"></script>
+<script src="js/welcome.js"></script>
+<script src="js/guide.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

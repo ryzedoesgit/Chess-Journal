@@ -1,0 +1,10 @@
+The chess pieces in this folder are NOT covered by the MIT licence of this project.
+
+Author:   Uray M. János (Green Chess)
+Source:   https://greenchess.net/info.php?item=downloads
+Based on: the chess pieces from Wikipedia
+Licence:  Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+          https://creativecommons.org/licenses/by-sa/3.0/
+
+The pictures have not been changed for Chess Journal. If you share them or change
+them, name the author and use the same licence.
